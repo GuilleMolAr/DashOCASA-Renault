@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ocasa-calypso: #0099A8;
+    --ocasa-calypso-dark: #056572;
+    --ocasa-green: #8FBF4C;
+    --ocasa-amber: #FFAB40;
+    --ocasa-canvas: #EFEFEF;
+    --ocasa-surface: #FFFFFF;
+    --ocasa-border: #DDE2E7;
+    --ocasa-ink: #1A232C;
+    --ocasa-muted: #5A6877;
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", Verdana, system-ui, -apple-system, sans-serif;
+    background-color: var(--ocasa-canvas);
+    color: var(--ocasa-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .font-mono-tabular {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "OCASA Control Operativo RC60",
+  "description": "Analítica operativa SAP RC60, trazabilidad de pedidos, OTs de alto valor y control de confirmación de bultos para OCASA Logística General.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
