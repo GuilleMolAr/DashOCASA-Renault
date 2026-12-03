@@ -89,9 +89,12 @@ export function getServiceAccountCredentials(): {
   if (rawJsonEnv) {
     const cleaned = stripOuterQuotes(rawJsonEnv);
     const candidates = [cleaned];
+    if (cleaned.includes('\\"')) {
+      candidates.push(cleaned.replace(/\\"/g, '"').replace(/\\\\n/g, '\\n'));
+    }
     if (!cleaned.startsWith('{')) {
       try {
-        candidates.push(Buffer.from(cleaned, 'base64').toString('utf8'));
+        candidates.push(Buffer.from(cleaned.replace(/\s+/g, ''), 'base64').toString('utf8'));
       } catch {
         // ignore base64 decode failure
       }

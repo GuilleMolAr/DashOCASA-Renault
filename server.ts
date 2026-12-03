@@ -20,6 +20,10 @@ async function createServer() {
 
   app.use(express.json({ limit: '2mb' }));
 
+  app.get(/^\/assets\/aistudio\/.*\.json$/i, (_req, res) => {
+    res.status(404).json({ ok: false, error: 'Recurso no disponible.' });
+  });
+
   app.get('/api/health', (_req, res) => {
     res.json({ ok: true, service: 'ocasa-rc60-analytics' });
   });
